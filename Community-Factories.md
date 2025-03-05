@@ -10,3 +10,4 @@ Loading chunks itself is a burden on the server, but we need to contextualize th
 Toward that, we hope that other players will use these factories, and help build them, and further creating a shared, connected world.
 
 [[Community Freight Train Requirements|Community Freight Train Requirements]] 
+[[How Community Factories Load|How Community Factories Load]]
