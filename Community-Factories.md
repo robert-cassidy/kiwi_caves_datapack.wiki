@@ -7,4 +7,6 @@ Our solution to this is the Power Loader mod and distributing the production aro
 
 Loading chunks itself is a burden on the server, but we need to contextualize that. Current limits are 8(?) chunks from the player, so everyone is loading about 289 (17x17) chunks, even when AFK. The Power Loader mod can load as few as 1 chunk and as many as 25, and our goal is to try and keep factories to 9 chunks, so when last season we ran over to load our tree farm, we were loading 289 chunks (plus the hundreds or thousands of others involved in traveling there) and now we're hoping to load about 9. Scheduled trains are always loaded, but the chunks around them are not, so this should result in a large reduction in chunk loading overall. At least all that is the theory.
 
-Toward, that we hope that other players will use these factories, and help build them, and further creating a shared, connected world. 
+Toward that, we hope that other players will use these factories, and help build them, and further creating a shared, connected world.
+
+[[Community Freight Train Requirements|Community Freight Train Requirements]] 
