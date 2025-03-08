@@ -13,17 +13,19 @@ The quarry can provide up to 1620 stacks (103,680) of each item, and can receive
 * Quarry Terracotta Load
 * Quarry Red Sand Load
 
+Each loading/unloading stop should have a timeout of 15 minutes or less (proceed after loading x stacks or 15 minutes). It takes 12 minutes to load 1620 stacks, so you can scale the 15 minutes accordingly.
+
 The quarry maintains its own train to supply lava utilizing its own siding. 
 
 Times to fully replenish each buffer:
 
-Cobblestone: 40min
-Gravel: 40min
-Sand: 40min
-Andesite: 2hr
-Tuff: 1hr 20min
-Clay: 2hr 40min
-Terracotta: 10hr 40min
-Red Sand: 10hr 40min
+Cobblestone: 40min  
+Gravel: 40min  
+Sand: 40min  
+Andesite: 2hr  
+Tuff: 1hr 20min  
+Clay: 2hr 40min  
+Terracotta: 10hr 40min  
+Red Sand: 10hr 40min  
 
 From cold start, it takes approximately 29 hours to fill all buffers. If users are taking large quantities of terracotta or red sand, they're asked to schedule their trains to run no more frequently than 1 minute per stack. If a user takes 400 stacks of red sand, schedule the train to return no sooner than 6hr 40min later to give the factory time to restock. 
